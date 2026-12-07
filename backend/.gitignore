@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local data (legacy JSON-file storage)
+backend/todos.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Archives
+*.zip
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
