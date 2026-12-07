@@ -2,9 +2,10 @@ import { useEffect, useState } from "react";
 import "./App.css";
 
 /** fetch() wrapper that always sends/accepts JSON. */
-const api = (url, opts) =>
-  fetch(url, { headers: { "Content-Type": "application/json" }, ...opts });
+const API_BASE = import.meta.env.VITE_API_URL || "";
 
+const api = (url, opts) =>
+  fetch(API_BASE + url, { headers: { "Content-Type": "application/json" }, ...opts });
 /**
  * Todo list UI. State lives in the backend; this component keeps a local
  * copy (`todos`) and updates it after each successful API call.
